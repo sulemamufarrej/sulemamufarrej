@@ -2,7 +2,7 @@
 
 **Analista de Dados | SQL · Python · Tableau · Power BI · Machine Learning**
 
-Sou Analista de Dados em Portugal, em transição de carreira a partir de uma trajetória em investigação científica, controlo de qualidade laboratorial (normas ISO/IEC 17025) e operações comerciais. Combino a experiência metodológica da análise físico-química com ferramentas modernas de dados para transformar informação em decisões de negócio claras e mensuráveis.
+Sou Analista de Dados em Portugal em busca da primeira oportunidade nesta área, em transição de carreira a partir de uma trajetória em investigação científica, controlo de qualidade laboratorial (normas ISO/IEC 17025) e operações comerciais. Combino a experiência metodológica da análise físico-química com ferramentas modernas de dados para transformar informação em decisões de negócio claras e mensuráveis.
 
 ---
 
